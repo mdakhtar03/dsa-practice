@@ -1,53 +1,48 @@
 class Solution {
   public:
-    vector<int> solve(int V,
-    unordered_map<int,vector<int>> &adjList,
-    unordered_map<int,int> inDegree){
-        queue<int> q;
-        vector<int> ans;
-        for(int i=0; i<V;i++){
-            if(inDegree[i] == 0){
-                q.push(i);
-            }
-        }
-        
-        //Main Logic
-        while(!q.empty()){
-            int frontNode = q.front();
-            q.pop();
-            ans.push_back(frontNode);
-            for(auto nbr: adjList[frontNode]){
-                inDegree[nbr]--;
-                if(inDegree[nbr]==0){
-                    q.push(nbr);
+    void solve(int &V,vector<vector<int>>& adj,
+                unordered_map<int,int> &indegree,
+                vector<int> &ans){
+            
+            queue<int> q;
+            
+            for(int i=0; i<V; i++){
+                if(indegree[i]==0){
+                    q.push(i);
                 }
             }
-            
-        }
+            while(!q.empty()){
+                int currNode = q.front();
+                q.pop();
+                ans.push_back(currNode);
+                auto edges = adj[currNode];
+                for(auto &edge:edges){
+                    indegree[edge]--;
+                    if(indegree[edge] == 0){
+                        q.push(edge);
+                    }
+                }
+                
+               
+            } 
+            }
+                    
         
-        return ans;
-    }
-    vector<int> topoSort(int V, vector<vector<int>>& edges) {
-        //Adjcency List
-        unordered_map<int,vector<int>> adjList;
-        
-        for(auto edge:edges){
-            int u = edge[0];
-            int v = edge[1];
-            adjList[u].push_back(v);
+    vector<int> topoSort(vector<vector<int>>& adj) {
+        // code here
+        int V=adj.size();
+        unordered_map<int,int> indegree;
+        for(int i=0; i<V; i++){
+            indegree[i]=0;
         }
-        //All inDegree
-        unordered_map<int,int> inDegree;
-        for(auto edge:edges){
-            int u = edge[0];
-            int v = edge[1];
-            //U->V
-            inDegree[v]++;
+        for(auto &nodes:adj){
+            for(auto &node:nodes){
+                indegree[node]++;
+            }
         }
         
         vector<int> ans;
-        ans = solve(V,adjList,inDegree);
+        solve(V, adj, indegree, ans);
         return ans;
-        
     }
 };
