@@ -1,52 +1,52 @@
+
 class Solution {
-  public:
-    int shortestPath(int V, vector<vector<int>> &edges, int src, int dest) {
-        //Adjcency List
-        unordered_map<int, vector<int>> adjList;
-        for(auto edge:edges){
-            int u = edge[0];
-            int v = edge[1];
-            adjList[u].push_back(v);
-            adjList[v].push_back(u);
-        }
-        //Parent List
-        unordered_map<int,int> parent;
-        //Visited true
-        unordered_map<int,bool> visited;
-        //Queue for bfs
+public:
+    int shortestPath(vector<vector<int>> &adj, int src, int dest) {
+
+        int V = adj.size();
+
+        unordered_map<int, bool> visited;
+        unordered_map<int, int> parent;
+
         queue<int> q;
-        
-        //Mark for source Node
+
+        // Initial state
         q.push(src);
-        parent[src] = -1;
-        
         visited[src] = true;
-        
-        while(!q.empty()){
-            int front = q.front();
+        parent[src] = -1;
+
+        // BFS
+        while(!q.empty()) {
+
+            int curr = q.front();
             q.pop();
-            for(auto nbr:adjList[front]){
-                if(!visited[nbr]){
-                    q.push(nbr);
-                    visited[nbr] = true;
-                    parent[nbr] = front;
+
+            for(auto node : adj[curr]) {
+
+                if(!visited[node]) {
+
+                    visited[node] = true;
+                    parent[node] = curr;
+
+                    q.push(node);
                 }
             }
         }
-        
-        if(!visited[dest]){
-            return -1;
+
+        // Destination not reachable
+        if(!visited[dest]) return -1;
+
+        // Backtracking to calculate shortest distance
+        int ans = 0;
+
+        while(parent[dest] != -1) {
+
+            int newParent = parent[dest];
+
+            ans++;
+            dest = newParent;
         }
-        
-        int node = dest;
-        int count = 0;
-        while(node != -1){
-            count++;
-            node = parent[node];
-        }
-        
-        return count-1;
-        
-        
+
+        return ans;
     }
 };
