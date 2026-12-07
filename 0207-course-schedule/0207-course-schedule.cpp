@@ -1,35 +1,49 @@
 class Solution {
 public:
-
     bool canFinish(int numCourses, vector<vector<int>>& prerequisites) {
-        //Adjcency List
-        //Indegree
-        unordered_map<int,vector<int>> adjList;
-        unordered_map<int,int> mp;
+        unordered_map<int, list<int>> adjList;
+        unordered_map<int,int> indgrees;
         int count = 0;
-        for(auto edge:prerequisites){
-            int u=edge[0];
-            int v=edge[1];
-            adjList[u].push_back(v);
-            mp[v]++;
-        }
         queue<int> q;
-        for(int i=0; i<numCourses;i++){
-            if(mp[i] == 0){
-                q.push(i);
+        for(int i = 0; i < numCourses; i++){
+            indgrees[i] = 0;
+        }
+        for(auto i:prerequisites){
+            int u = i[0];
+            int v = i[1];
+            adjList[v].push_back(u);
+        }
+        //Indegree
+        for(auto &adj:adjList){
+            for(auto &node:adj.second){
+                indgrees[node]++;
+            }
+
+        }
+
+        for(auto &nodes:indgrees){
+            int node = nodes.first;
+            int indgree = nodes.second;
+            if(indgree == 0){
+                q.push(node);
+                
             }
         }
+
         while(!q.empty()){
-            int front = q.front();
+            int frontNode = q.front();
+            count++;
             q.pop();
-            ++count;
-            for(auto nbr:adjList[front]){
-                mp[nbr]--;
-                if(mp[nbr] == 0){
-                    q.push(nbr);
+
+            for(auto &node:adjList[frontNode]){
+                indgrees[node]--;
+                if(indgrees[node]==0){
+                    q.push(node);
+                    
                 }
             }
         }
-       return numCourses == count;
+    
+    return count == numCourses;
     }
 };
