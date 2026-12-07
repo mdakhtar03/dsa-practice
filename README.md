@@ -655,6 +655,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/mdakhtar03/dsa-practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/mdakhtar03/dsa-practice/tree/master/0199-binary-tree-right-side-view) |
 | [0207-course-schedule](https://github.com/mdakhtar03/dsa-practice/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/mdakhtar03/dsa-practice/tree/master/0210-course-schedule-ii) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/mdakhtar03/dsa-practice/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/mdakhtar03/dsa-practice/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/mdakhtar03/dsa-practice/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -724,6 +725,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/mdakhtar03/dsa-practice/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/mdakhtar03/dsa-practice/tree/master/0199-binary-tree-right-side-view) |
 | [0207-course-schedule](https://github.com/mdakhtar03/dsa-practice/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/mdakhtar03/dsa-practice/tree/master/0210-course-schedule-ii) |
 | [0279-perfect-squares](https://github.com/mdakhtar03/dsa-practice/tree/master/0279-perfect-squares) |
 | [0301-remove-invalid-parentheses](https://github.com/mdakhtar03/dsa-practice/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/mdakhtar03/dsa-practice/tree/master/0322-coin-change) |
@@ -865,10 +867,12 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/mdakhtar03/dsa-practice/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/mdakhtar03/dsa-practice/tree/master/0210-course-schedule-ii) |
 ## Topological Sort
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/mdakhtar03/dsa-practice/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/mdakhtar03/dsa-practice/tree/master/0210-course-schedule-ii) |
 ## Game Theory
 |  |
 | ------- |
