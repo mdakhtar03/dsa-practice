@@ -14,8 +14,8 @@ public:
         for(auto &prerequisite:prerequisites){
             int u = prerequisite[0];
             int v = prerequisite[1];
-            adjList[u].push_back(v);
-            indegrees[v]++;
+            adjList[v].push_back(u);
+            indegrees[u]++;
         }
 
 
@@ -39,7 +39,7 @@ public:
 
         }
         if(ans.size() == numCourses){
-            reverse(ans.begin(),ans.end());
+            // reverse(ans.begin(),ans.end());
             return ans;
         }
         return {};
