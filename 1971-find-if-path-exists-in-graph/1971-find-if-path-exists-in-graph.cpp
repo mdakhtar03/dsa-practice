@@ -1,45 +1,42 @@
 class Solution {
 public:
-    bool solveUsingDFS(int source, unordered_map<int, vector<int>>& adjList,
-                       unordered_map<int, bool>& visited, int destination) {
-        if(source == destination){
-            return true;
+    bool validPath(int n, vector<vector<int>>& edges, int source, int destination) {
+        queue<int> q;
+        unordered_map<int,list<int>> adjList;
+        unordered_map<int, int> parent;
+        unordered_map<int ,bool> visited;
+
+        for(int i=0;i<n; i++){
+            visited[i]=false;
         }
-        if(visited[source] == true){
-            return false;
-        }
-        
-        if(!visited[source]){
-            visited[source] = true;
-            for(auto &curr:adjList[source]){
-               bool ans =  solveUsingDFS(curr, adjList, visited, destination);
-               if(ans) return true;
-            }
-
-        }
-        
-    return false;
-    }
-
-    bool validPath(int n, vector<vector<int>>& edges, int source,
-                   int destination) {
-
-
-        unordered_map<int, vector<int>> adjList;
-        unordered_map<int, bool> visited;
-        for (auto& edge : edges) {
+        for(auto &edge:edges){
             int u = edge[0];
             int v = edge[1];
             adjList[u].push_back(v);
             adjList[v].push_back(u);
         }
-        for (int i = 0; i < n; i++) {
-            visited[i] = false;
+        q.push(source);
+        visited[source] = true;
+        parent[source]=-1;
+
+        while(!q.empty()){
+            int frontNode = q.front();
+            q.pop();
+
+                for(auto &nbr:adjList[frontNode]){
+                    if(!visited[nbr]){
+                        visited[nbr] = true;
+                        parent[nbr] = frontNode;
+                        q.push(nbr);
+                    }
+                }
+            
         }
-      
-        return solveUsingDFS(source, adjList, visited, destination);
-        
 
+       if(visited[destination] == false){
+        return false;
+       }
 
+        return true;
     }
 };
