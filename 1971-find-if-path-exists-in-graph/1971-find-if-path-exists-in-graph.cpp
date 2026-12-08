@@ -2,7 +2,7 @@ class Solution {
 public:
     bool validPath(int n, vector<vector<int>>& edges, int source, int destination) {
         queue<int> q;
-        unordered_map<int,list<int>> adjList;
+        unordered_map<int,vector<int>> adjList;
         // unordered_map<int, int> parent;
         unordered_map<int ,bool> visited;
 
