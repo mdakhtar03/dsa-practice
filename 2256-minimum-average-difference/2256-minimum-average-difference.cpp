@@ -1,7 +1,7 @@
 class Solution {
 public:
     using  ll = long long ;
-    int mod = 10e7;
+
     int minimumAverageDifference(vector<int>& nums) {
         int ans = 0;
         ll minAvg = INT_MAX;
