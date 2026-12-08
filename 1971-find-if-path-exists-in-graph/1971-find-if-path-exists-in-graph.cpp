@@ -3,7 +3,7 @@ public:
     bool validPath(int n, vector<vector<int>>& edges, int source, int destination) {
         queue<int> q;
         unordered_map<int,list<int>> adjList;
-        unordered_map<int, int> parent;
+        // unordered_map<int, int> parent;
         unordered_map<int ,bool> visited;
 
         for(int i=0;i<n; i++){
@@ -17,26 +17,26 @@ public:
         }
         q.push(source);
         visited[source] = true;
-        parent[source]=-1;
+        // parent[source]=-1;
 
         while(!q.empty()){
             int frontNode = q.front();
             q.pop();
-
+                if(frontNode == destination){
+                    return true;
+                }
                 for(auto &nbr:adjList[frontNode]){
                     if(!visited[nbr]){
                         visited[nbr] = true;
-                        parent[nbr] = frontNode;
+                        // parent[nbr] = frontNode;
                         q.push(nbr);
                     }
                 }
             
         }
 
-       if(visited[destination] == false){
-        return false;
-       }
+       
 
-        return true;
+        return false;
     }
 };
