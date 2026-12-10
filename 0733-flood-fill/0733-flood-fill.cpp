@@ -26,7 +26,9 @@ public:
         
     }
     vector<vector<int>> floodFill(vector<vector<int>>& image, int sr, int sc, int color) {
-        //Start from sr and sc 
+        
+        if(image[sr][sc] == color) return image;
+
         int m = image.size();
         int n = image[0].size();
         int value = image[sr][sc];
