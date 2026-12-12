@@ -11,23 +11,31 @@
  */
 class Solution {
 public:
- vector<int> rightView(TreeNode *root, vector<int> &ans,int level){
-      if(root == NULL){
-          return ans;
-      }
-      
-      if(level == ans.size()){
-          ans.push_back(root->val);
-      }
-      rightView(root->right, ans, level+1);
-      rightView(root->left, ans, level+1);
-      
-      return ans;
-  }
     vector<int> rightSideView(TreeNode* root) {
-                 vector<int> ans;
-        int level=0;
-        rightView(root, ans, level);
+        if(!root){
+            return {};
+        }
+        vector<int> ans;
+        queue<TreeNode*> q;
+        q.push(root);
+        
+        
+        while(!q.empty()){
+            int n = q.size();
+            TreeNode* frontNode = NULL;
+            while(n--){
+                frontNode = q.front();
+                q.pop();
+                if(frontNode->left != NULL){
+                    q.push(frontNode->left);
+                }
+                if(frontNode -> right != NULL){
+                    q.push(frontNode->right);
+                }
+            }
+            ans.push_back(frontNode->val);
+        }
+
         return ans;
     }
 };
