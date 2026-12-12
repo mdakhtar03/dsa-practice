@@ -1,4 +1,4 @@
-/*
+/* 
 class Node {
   public:
     int data;
@@ -10,51 +10,38 @@ class Node {
         left = nullptr;
         right = nullptr;
     }
-};
-*/
+}; */
 
 class Solution {
   public:
+    
     vector<int> topView(Node *root) {
-       queue<pair<Node*, int>> q;
-       q.push(make_pair(root,0));
-       unordered_map<int,Node*> mp;
-       
-       int minDist = INT_MAX;
-       int maxDist = INT_MIN;
-       
-        while(!q.empty()){
-            pair<Node*,int> frontPair = q.front();
-            q.pop();
-            Node* temp = frontPair.first;
-            int distant = frontPair.second;
-            
-            minDist = min(minDist, distant);
-            maxDist = max(maxDist, distant);
-            
-            
-            if(mp.find(distant) == mp.end()){
-                mp[distant] = temp;
-            }
-            //left
-            if(temp->left != NULL){
-                q.push(make_pair(temp->left,distant-1));
-            }
-            if(temp->right != NULL){
-                q.push(make_pair(temp->right,distant+1));
-            }
-            
-        }
         vector<int> ans;
+        map<int,int> hdtoNodeMap;
+        queue<pair<Node*,int>> q;
+        q.push({root,0});
         
-        for(int i=minDist; i<=maxDist; i++){
-            ans.push_back(mp[i]->data);
+        
+        while(!q.empty()){
+            auto front = q.front();
+            q.pop();
+            Node* frontNode = front.first;
+            int hd = front.second;
+            if(hdtoNodeMap.find(hd) == hdtoNodeMap.end()){
+                hdtoNodeMap[hd] = frontNode->data;
+            }
+            
+            //Check child
+            if(frontNode->left)
+                q.push({frontNode->left, hd-1});
+            
+            if(frontNode->right)
+                q.push({frontNode->right, hd+1});
         }
         
-        
+        for(auto it:hdtoNodeMap){
+            ans.push_back(it.second);
+        }
         return ans;
     }
-    
-    
-    
 };
