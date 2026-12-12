@@ -1,5 +1,4 @@
-/*
-Definition for Node
+/* Structrue of Binary Tree Node
 class Node {
 public:
     int data;
@@ -10,32 +9,22 @@ public:
         data = val;
         left = right = nullptr;
     }
-};
-*/
+};*/
 
 class Solution {
   public:
-   void findAns(int &ans, int &MaxH, Node* Ptr){
-     if(Ptr == NULL){
-         ans = max(ans,MaxH);
-         return;
-     }
-     MaxH++;
-     
-     findAns(ans, MaxH, Ptr->left);
-     findAns(ans, MaxH, Ptr->right);
-     MaxH--;
- }
+    int solveUsingDFS(Node* root){
+        if(!root){
+            return 0;
+        }
+        
+        int  leftAns = 1 + solveUsingDFS(root->left);
+        int rightAns = 1 +  solveUsingDFS(root->right);
+        
+        return max(leftAns,rightAns);
+    }
     int height(Node* root) {
         // code here
-        int MaxH =0;
-        int ans =0;
-        if(root == NULL){
-            return ans;
-        }
-        Node* Ptr = root;
-        findAns(ans, MaxH, Ptr);
-        
-        return ans-1;
+        return solveUsingDFS(root)-1;
     }
 };
