@@ -220,6 +220,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/mdakhtar03/dsa-practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/mdakhtar03/dsa-practice/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/mdakhtar03/dsa-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mdakhtar03/dsa-practice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/mdakhtar03/dsa-practice/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/mdakhtar03/dsa-practice/tree/master/3886-sum-of-sortable-integers) |
 | [3934-smallest-unique-subarray](https://github.com/mdakhtar03/dsa-practice/tree/master/3934-smallest-unique-subarray) |
@@ -897,6 +898,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/mdakhtar03/dsa-practice/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/mdakhtar03/dsa-practice/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/mdakhtar03/dsa-practice/tree/master/3514-number-of-unique-xor-triplets-ii) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mdakhtar03/dsa-practice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/mdakhtar03/dsa-practice/tree/master/3886-sum-of-sortable-integers) |
 ## Queue
 |  |
