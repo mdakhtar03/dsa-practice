@@ -1,45 +1,48 @@
 class Solution {
 public:
-    int solveUsingRec(int prev, int i, vector<int>& nums){
-        if(i>=nums.size()){
+    int solveUsingRec(vector<int>& nums, int prev, int curr){
+        //Base Case
+        if(curr >= nums.size()){
             return 0;
         }
 
-        int include = INT_MIN;
-        if(prev == -1 || prev < nums[i]){
-            include = solveUsingRec(nums[i], i+1, nums)+1;
+        
+        int include = 0;
+        if(prev == -1 || nums[prev]<nums[curr]){
+            
+            include = 1 + solveUsingRec(nums, curr, curr+1);
         }
 
-        int exclude = solveUsingRec(prev, i+1, nums);
+        int exclude = solveUsingRec(nums, prev, curr+1);
 
-        return max(include, exclude);
-        
+        return max(include,exclude);
+
     }
-    int solveUsingMem(int prev, int i, vector<int>& nums,
-                        vector<vector<int>>& dp){
-        if(i>=nums.size()){
+    int solveUsingMem(vector<int>& nums, int prev, int curr,vector<vector<int>> &dp){
+        //Base Case
+        if(curr >= nums.size()){
             return 0;
         }
-        if(prev != -1 && dp[prev][i] != -1){
-            return dp[prev][i];
-        }
-        int include = INT_MIN;
-        if(prev == -1 || nums[prev] < nums[i]){
-            include = solveUsingMem(i, i+1, nums,dp)+1;
-        }
-
-        int exclude = solveUsingMem(prev, i+1, nums,dp);
-
-        if(prev != -1){
-            dp[prev][i] =  max(include, exclude);
-        }
-
-        return  max(include, exclude);
         
+        if(dp[prev+1][curr] != -1){
+            return dp[prev+1][curr];
+        }
+        
+        int include = 0;
+        if(prev == -1 || nums[prev]<nums[curr]){
+            
+            include = 1 + solveUsingMem(nums, curr, curr+1,dp);
+        }
+
+        int exclude = solveUsingMem(nums, prev, curr+1,dp);
+
+        dp[prev+1][curr] = max(include,exclude);
+        return dp[prev+1][curr];
     }
     int lengthOfLIS(vector<int>& nums) {
         int n = nums.size();
-        vector<vector<int>> dp(n+1,vector<int>(n+1, -1));
-        return solveUsingMem(-1, 0, nums,dp);
+        vector<vector<int>> dp(n+1, vector<int>(n+1, -1));
+
+        return solveUsingMem(nums,-1,0,dp);
     }
 };
