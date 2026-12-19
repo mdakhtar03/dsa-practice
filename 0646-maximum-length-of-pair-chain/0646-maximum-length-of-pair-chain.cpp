@@ -40,7 +40,7 @@ public:
     int findLongestChain(vector<vector<int>>& pairs) {
         int n = pairs.size();
         sort(pairs.begin(), pairs.end());
-        vector<vector<int>> dp(n + 1, vector<int>(n, INT_MIN));
+        vector<vector<int>> dp(n + 1, vector<int>(n+1, INT_MIN));
         return solveUsingMem(pairs, 0, -1, dp);
     }
 };
