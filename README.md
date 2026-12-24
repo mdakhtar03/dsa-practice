@@ -15,6 +15,7 @@
 | [0189-rotate-array](https://github.com/mdakhtar03/dsa-practice/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/mdakhtar03/dsa-practice/tree/master/0263-ugly-number) |
 | [0279-perfect-squares](https://github.com/mdakhtar03/dsa-practice/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/mdakhtar03/dsa-practice/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/mdakhtar03/dsa-practice/tree/master/0371-sum-of-two-integers) |
 | [0390-elimination-game](https://github.com/mdakhtar03/dsa-practice/tree/master/0390-elimination-game) |
 | [0415-add-strings](https://github.com/mdakhtar03/dsa-practice/tree/master/0415-add-strings) |
@@ -1068,4 +1069,8 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/mdakhtar03/dsa-practice/tree/master/0207-course-schedule) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/mdakhtar03/dsa-practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
