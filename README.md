@@ -13,6 +13,7 @@
 | [0070-climbing-stairs](https://github.com/mdakhtar03/dsa-practice/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/mdakhtar03/dsa-practice/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/mdakhtar03/dsa-practice/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/mdakhtar03/dsa-practice/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/mdakhtar03/dsa-practice/tree/master/0263-ugly-number) |
 | [0279-perfect-squares](https://github.com/mdakhtar03/dsa-practice/tree/master/0279-perfect-squares) |
 | [0319-bulb-switcher](https://github.com/mdakhtar03/dsa-practice/tree/master/0319-bulb-switcher) |
@@ -123,6 +124,7 @@
 | [0189-rotate-array](https://github.com/mdakhtar03/dsa-practice/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/mdakhtar03/dsa-practice/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/mdakhtar03/dsa-practice/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/mdakhtar03/dsa-practice/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/mdakhtar03/dsa-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/mdakhtar03/dsa-practice/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/mdakhtar03/dsa-practice/tree/master/0215-kth-largest-element-in-an-array) |
@@ -918,6 +920,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/mdakhtar03/dsa-practice/tree/master/0204-count-primes) |
 | [1201-ugly-number-iii](https://github.com/mdakhtar03/dsa-practice/tree/master/1201-ugly-number-iii) |
 | [1952-three-divisors](https://github.com/mdakhtar03/dsa-practice/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/mdakhtar03/dsa-practice/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -927,6 +930,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/mdakhtar03/dsa-practice/tree/master/0204-count-primes) |
 | [1291-sequential-digits](https://github.com/mdakhtar03/dsa-practice/tree/master/1291-sequential-digits) |
 | [1952-three-divisors](https://github.com/mdakhtar03/dsa-practice/tree/master/1952-three-divisors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/mdakhtar03/dsa-practice/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -1080,4 +1084,16 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/mdakhtar03/dsa-practice/tree/master/0319-bulb-switcher) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/mdakhtar03/dsa-practice/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/mdakhtar03/dsa-practice/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/mdakhtar03/dsa-practice/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
