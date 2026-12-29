@@ -548,6 +548,7 @@
 | [0136-single-number](https://github.com/mdakhtar03/dsa-practice/tree/master/0136-single-number) |
 | [0222-count-complete-tree-nodes](https://github.com/mdakhtar03/dsa-practice/tree/master/0222-count-complete-tree-nodes) |
 | [0287-find-the-duplicate-number](https://github.com/mdakhtar03/dsa-practice/tree/master/0287-find-the-duplicate-number) |
+| [0338-counting-bits](https://github.com/mdakhtar03/dsa-practice/tree/master/0338-counting-bits) |
 | [0371-sum-of-two-integers](https://github.com/mdakhtar03/dsa-practice/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/mdakhtar03/dsa-practice/tree/master/0389-find-the-difference) |
 | [0779-k-th-symbol-in-grammar](https://github.com/mdakhtar03/dsa-practice/tree/master/0779-k-th-symbol-in-grammar) |
@@ -641,6 +642,7 @@
 | [0279-perfect-squares](https://github.com/mdakhtar03/dsa-practice/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/mdakhtar03/dsa-practice/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/mdakhtar03/dsa-practice/tree/master/0322-coin-change) |
+| [0338-counting-bits](https://github.com/mdakhtar03/dsa-practice/tree/master/0338-counting-bits) |
 | [0486-predict-the-winner](https://github.com/mdakhtar03/dsa-practice/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/mdakhtar03/dsa-practice/tree/master/0509-fibonacci-number) |
 | [0646-maximum-length-of-pair-chain](https://github.com/mdakhtar03/dsa-practice/tree/master/0646-maximum-length-of-pair-chain) |
