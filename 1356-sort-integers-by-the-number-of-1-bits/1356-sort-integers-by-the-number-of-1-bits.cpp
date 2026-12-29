@@ -1,6 +1,6 @@
 class Solution {
 public:
-    static int  number_of_bits(int num){
+     int  number_of_bits(int num){
         int count = 0;
         while(num){
             if(num&1)
@@ -10,9 +10,15 @@ public:
         }
         return count;
     }
-    static bool  comparator (int& a, int& b){
-            int a_bits = number_of_bits(a);
-            int b_bits = number_of_bits(b);
+   
+    
+    vector<int> sortByBits(vector<int>& arr) {
+
+        
+        auto comp = [&](int& a, int& b){
+         
+            int a_bits = __builtin_popcount(a);
+            int b_bits = __builtin_popcount(b);
             
             if (a_bits == b_bits)
                     return a < b;
@@ -21,15 +27,12 @@ public:
             return a_bits<b_bits;
 
         
-        }
-    
-    vector<int> sortByBits(vector<int>& arr) {
-
         
+        };
 
 
 
-        sort(arr.begin(), arr.end(),comparator);
+        sort(arr.begin(), arr.end(),comp);
 
         
         return arr;
