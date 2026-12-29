@@ -319,6 +319,7 @@
 | [1328-break-a-palindrome](https://github.com/mdakhtar03/dsa-practice/tree/master/1328-break-a-palindrome) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/mdakhtar03/dsa-practice/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [1436-destination-city](https://github.com/mdakhtar03/dsa-practice/tree/master/1436-destination-city) |
+| [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/mdakhtar03/dsa-practice/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [1496-path-crossing](https://github.com/mdakhtar03/dsa-practice/tree/master/1496-path-crossing) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/mdakhtar03/dsa-practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/mdakhtar03/dsa-practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -403,6 +404,7 @@
 | [1331-rank-transform-of-an-array](https://github.com/mdakhtar03/dsa-practice/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/mdakhtar03/dsa-practice/tree/master/1357-apply-discount-every-n-orders) |
 | [1436-destination-city](https://github.com/mdakhtar03/dsa-practice/tree/master/1436-destination-city) |
+| [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/mdakhtar03/dsa-practice/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [1496-path-crossing](https://github.com/mdakhtar03/dsa-practice/tree/master/1496-path-crossing) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/mdakhtar03/dsa-practice/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/mdakhtar03/dsa-practice/tree/master/2295-replace-elements-in-an-array) |
@@ -561,6 +563,7 @@
 | [1018-binary-prefix-divisible-by-5](https://github.com/mdakhtar03/dsa-practice/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1310-xor-queries-of-a-subarray](https://github.com/mdakhtar03/dsa-practice/tree/master/1310-xor-queries-of-a-subarray) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/mdakhtar03/dsa-practice/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/mdakhtar03/dsa-practice/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/mdakhtar03/dsa-practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/mdakhtar03/dsa-practice/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/mdakhtar03/dsa-practice/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -920,6 +923,7 @@
 |  |
 | ------- |
 | [0706-design-hashmap](https://github.com/mdakhtar03/dsa-practice/tree/master/0706-design-hashmap) |
+| [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/mdakhtar03/dsa-practice/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [3934-smallest-unique-subarray](https://github.com/mdakhtar03/dsa-practice/tree/master/3934-smallest-unique-subarray) |
 ## Memoization
 |  |
@@ -1073,6 +1077,7 @@
 ## Rolling Hash
 |  |
 | ------- |
+| [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/mdakhtar03/dsa-practice/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [3934-smallest-unique-subarray](https://github.com/mdakhtar03/dsa-practice/tree/master/3934-smallest-unique-subarray) |
 ## Suffix Array
 |  |
@@ -1098,6 +1103,7 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/mdakhtar03/dsa-practice/tree/master/0207-course-schedule) |
+| [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/mdakhtar03/dsa-practice/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 ## Brainteaser
 |  |
 | ------- |
