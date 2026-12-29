@@ -10,7 +10,7 @@ public:
         }
         return count;
     }
-    static bool  comparator (int a, int b){
+    static bool  comparator (int& a, int& b){
             int a_bits = number_of_bits(a);
             int b_bits = number_of_bits(b);
             
