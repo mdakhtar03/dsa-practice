@@ -1,35 +1,32 @@
 class Solution {
 public:
-    bool solveUsingRec(vector<int>& arr, int i,
-        vector<bool>& visited){
-        //BaseCase
+    bool canReach(vector<int>& arr, int start) {
+        queue<int> q;
+        unordered_map<int,bool> vis;
         int n = arr.size();
-        if(i>=n || i<0){
-            return false;
+
+        q.push(start);
+        vis[start] = true;
+
+        while(!q.empty()){
+            int front = q.front();
+            q.pop();
+
+            if(arr[front] == 0)
+                return true;
+
+            if(front-arr[front]>=0 && !vis[front-arr[front]]){
+                q.push(front-arr[front]);
+                vis[front-arr[front]] = true;
+            }
+
+            if(front+arr[front]<n && !vis[front+arr[front]]){
+                q.push(front+arr[front]);
+                vis[front+arr[front]] = true;
+            }
         }
 
-        if(visited[i] == true)
-            return false;
-        
+        return false;
 
-        visited[i] = true;
-
-        if(i<n && i>=0 && arr[i] == 0)
-            return true;
-
-        //MoveForward
-        bool moveForward=false;
-        bool moveBackward=false;
-        if(arr[i]+i<arr.size())
-            moveForward = solveUsingRec(arr, i+arr[i],visited);
-        
-        if(i-arr[i]>=0)
-            moveBackward = solveUsingRec(arr,i-arr[i], visited);
-        
-        return (moveBackward || moveForward);
-    }
-    bool canReach(vector<int>& arr, int start) {
-        vector<bool> visited(arr.size(), false);
-        return solveUsingRec(arr,start, visited);
     }
 };
