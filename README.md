@@ -619,6 +619,7 @@
 | [0295-find-median-from-data-stream](https://github.com/mdakhtar03/dsa-practice/tree/master/0295-find-median-from-data-stream) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/mdakhtar03/dsa-practice/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0658-find-k-closest-elements](https://github.com/mdakhtar03/dsa-practice/tree/master/0658-find-k-closest-elements) |
+| [0743-network-delay-time](https://github.com/mdakhtar03/dsa-practice/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/mdakhtar03/dsa-practice/tree/master/0767-reorganize-string) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/mdakhtar03/dsa-practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1882-process-tasks-using-servers](https://github.com/mdakhtar03/dsa-practice/tree/master/1882-process-tasks-using-servers) |
@@ -764,6 +765,7 @@
 | [0606-construct-string-from-binary-tree](https://github.com/mdakhtar03/dsa-practice/tree/master/0606-construct-string-from-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/mdakhtar03/dsa-practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0733-flood-fill](https://github.com/mdakhtar03/dsa-practice/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/mdakhtar03/dsa-practice/tree/master/0743-network-delay-time) |
 | [0938-range-sum-of-bst](https://github.com/mdakhtar03/dsa-practice/tree/master/0938-range-sum-of-bst) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/mdakhtar03/dsa-practice/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/mdakhtar03/dsa-practice/tree/master/1254-number-of-closed-islands) |
@@ -840,6 +842,7 @@
 | [0547-number-of-provinces](https://github.com/mdakhtar03/dsa-practice/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/mdakhtar03/dsa-practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0733-flood-fill](https://github.com/mdakhtar03/dsa-practice/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/mdakhtar03/dsa-practice/tree/master/0743-network-delay-time) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/mdakhtar03/dsa-practice/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/mdakhtar03/dsa-practice/tree/master/0994-rotting-oranges) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/mdakhtar03/dsa-practice/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -989,6 +992,7 @@
 | [0207-course-schedule](https://github.com/mdakhtar03/dsa-practice/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/mdakhtar03/dsa-practice/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/mdakhtar03/dsa-practice/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/mdakhtar03/dsa-practice/tree/master/0743-network-delay-time) |
 | [1971-find-if-path-exists-in-graph](https://github.com/mdakhtar03/dsa-practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/mdakhtar03/dsa-practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
@@ -1142,4 +1146,12 @@
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/mdakhtar03/dsa-practice/tree/master/0380-insert-delete-getrandom-o1) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/mdakhtar03/dsa-practice/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/mdakhtar03/dsa-practice/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
