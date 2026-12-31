@@ -98,6 +98,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/mdakhtar03/dsa-practice/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/mdakhtar03/dsa-practice/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/mdakhtar03/dsa-practice/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/mdakhtar03/dsa-practice/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/mdakhtar03/dsa-practice/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/mdakhtar03/dsa-practice/tree/master/0031-next-permutation) |
@@ -252,6 +253,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mdakhtar03/dsa-practice/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/mdakhtar03/dsa-practice/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/mdakhtar03/dsa-practice/tree/master/0015-3sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/mdakhtar03/dsa-practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/mdakhtar03/dsa-practice/tree/master/0031-next-permutation) |
@@ -435,6 +437,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/mdakhtar03/dsa-practice/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/mdakhtar03/dsa-practice/tree/master/0045-jump-game-ii) |
 | [0134-gas-station](https://github.com/mdakhtar03/dsa-practice/tree/master/0134-gas-station) |
 | [0179-largest-number](https://github.com/mdakhtar03/dsa-practice/tree/master/0179-largest-number) |
