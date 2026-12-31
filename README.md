@@ -719,6 +719,7 @@
 | [0113-path-sum-ii](https://github.com/mdakhtar03/dsa-practice/tree/master/0113-path-sum-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/mdakhtar03/dsa-practice/tree/master/0301-remove-invalid-parentheses) |
 | [0784-letter-case-permutation](https://github.com/mdakhtar03/dsa-practice/tree/master/0784-letter-case-permutation) |
+| [0797-all-paths-from-source-to-target](https://github.com/mdakhtar03/dsa-practice/tree/master/0797-all-paths-from-source-to-target) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/mdakhtar03/dsa-practice/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Linked List
 |  |
@@ -773,6 +774,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/mdakhtar03/dsa-practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0733-flood-fill](https://github.com/mdakhtar03/dsa-practice/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/mdakhtar03/dsa-practice/tree/master/0743-network-delay-time) |
+| [0797-all-paths-from-source-to-target](https://github.com/mdakhtar03/dsa-practice/tree/master/0797-all-paths-from-source-to-target) |
 | [0938-range-sum-of-bst](https://github.com/mdakhtar03/dsa-practice/tree/master/0938-range-sum-of-bst) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/mdakhtar03/dsa-practice/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/mdakhtar03/dsa-practice/tree/master/1254-number-of-closed-islands) |
@@ -851,6 +853,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/mdakhtar03/dsa-practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0733-flood-fill](https://github.com/mdakhtar03/dsa-practice/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/mdakhtar03/dsa-practice/tree/master/0743-network-delay-time) |
+| [0797-all-paths-from-source-to-target](https://github.com/mdakhtar03/dsa-practice/tree/master/0797-all-paths-from-source-to-target) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/mdakhtar03/dsa-practice/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/mdakhtar03/dsa-practice/tree/master/0994-rotting-oranges) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/mdakhtar03/dsa-practice/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -1001,6 +1004,7 @@
 | [0210-course-schedule-ii](https://github.com/mdakhtar03/dsa-practice/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/mdakhtar03/dsa-practice/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/mdakhtar03/dsa-practice/tree/master/0743-network-delay-time) |
+| [0797-all-paths-from-source-to-target](https://github.com/mdakhtar03/dsa-practice/tree/master/0797-all-paths-from-source-to-target) |
 | [1791-find-center-of-star-graph](https://github.com/mdakhtar03/dsa-practice/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/mdakhtar03/dsa-practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/mdakhtar03/dsa-practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
@@ -1130,6 +1134,7 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/mdakhtar03/dsa-practice/tree/master/0207-course-schedule) |
+| [0797-all-paths-from-source-to-target](https://github.com/mdakhtar03/dsa-practice/tree/master/0797-all-paths-from-source-to-target) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/mdakhtar03/dsa-practice/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 ## Brainteaser
 |  |
