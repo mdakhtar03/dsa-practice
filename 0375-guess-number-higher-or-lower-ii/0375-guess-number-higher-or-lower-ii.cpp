@@ -30,8 +30,26 @@ public:
          dp[start][end] = ans;
          return dp[start][end];
     }
+    int solveUsingTabulation(int n){
+        vector<vector<int>> dp(n+1, vector<int>(n+1,0));
+        for(int start = n; start>=1; start--){
+            for(int end = 1; end<=n; end++){
+                if(start == end)
+                    continue;
+
+                  int ans = INT_MAX;
+
+                for(int i=start; i<=end; i++){
+                    ans = min(ans, i+max(solveUsingMem(start, i-1,dp), solveUsingMem(i+1,end,dp)));
+                }
+
+                dp[start][end] = ans; 
+            }
+        }
+        return dp[1][n];
+    }
     int getMoneyAmount(int n) {
         vector<vector<int>> dp(n+1, vector<int>(n+1,-1));
-        return solveUsingMem(1,n,dp);
+        return solveUsingTabulation(n);
     }
 };
