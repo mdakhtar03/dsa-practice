@@ -53,8 +53,33 @@ public:
 
         bool exclude = solveUsingMem(target, i+1, nums,dp);
 
-        return dp[i][target]  = (include||exclude);
+        dp[i][target]  = (include||exclude);
+        return dp[i][target];
+    }
 
+    bool solveUsingTabulation(vector<int>& nums, int target){
+        int n = nums.size();
+        vector<vector<int>> dp(n+1, vector<int>(target+1, 0));
+
+        for(int i=0; i<nums.size(); i++){
+            dp[i][0] = 1;
+        }
+
+        for(int index = n-1; index>=0; index--){
+            for(int t = 1; t<=target; t++){
+                
+                bool include = false;
+
+                if(t-nums[index]>=0)
+                    include = dp[index+1][t-nums[index]];
+
+                bool exclude = dp[index+1][t];
+
+                dp[index][t]  = (include||exclude);
+            }
+        }
+
+        return dp[0][target];
     }
     bool canPartition(vector<int>& nums) {
         int n = nums.size();
@@ -73,6 +98,6 @@ public:
 
         int target = sum/2;
         
-        return solveUsingMem(target, 0, nums,dp);
+        return solveUsingTabulation(nums,target);
     }
 };
