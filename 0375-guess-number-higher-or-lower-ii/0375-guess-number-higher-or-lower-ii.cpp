@@ -49,7 +49,7 @@ public:
         return dp[1][n];
     }
     int getMoneyAmount(int n) {
-        vector<vector<int>> dp(n+1, vector<int>(n+1,-1));
+        // vector<vector<int>> dp(n+1, vector<int>(n+1,-1));
         return solveUsingTabulation(n);
     }
 };
