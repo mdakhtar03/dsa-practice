@@ -142,6 +142,7 @@
 | [0303-range-sum-query-immutable](https://github.com/mdakhtar03/dsa-practice/tree/master/0303-range-sum-query-immutable) |
 | [0322-coin-change](https://github.com/mdakhtar03/dsa-practice/tree/master/0322-coin-change) |
 | [0380-insert-delete-getrandom-o1](https://github.com/mdakhtar03/dsa-practice/tree/master/0380-insert-delete-getrandom-o1) |
+| [0416-partition-equal-subset-sum](https://github.com/mdakhtar03/dsa-practice/tree/master/0416-partition-equal-subset-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/mdakhtar03/dsa-practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/mdakhtar03/dsa-practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/mdakhtar03/dsa-practice/tree/master/0485-max-consecutive-ones) |
@@ -677,6 +678,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/mdakhtar03/dsa-practice/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/mdakhtar03/dsa-practice/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/mdakhtar03/dsa-practice/tree/master/0338-counting-bits) |
+| [0416-partition-equal-subset-sum](https://github.com/mdakhtar03/dsa-practice/tree/master/0416-partition-equal-subset-sum) |
 | [0486-predict-the-winner](https://github.com/mdakhtar03/dsa-practice/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/mdakhtar03/dsa-practice/tree/master/0509-fibonacci-number) |
 | [0646-maximum-length-of-pair-chain](https://github.com/mdakhtar03/dsa-practice/tree/master/0646-maximum-length-of-pair-chain) |
@@ -1100,6 +1102,7 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/mdakhtar03/dsa-practice/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/mdakhtar03/dsa-practice/tree/master/0416-partition-equal-subset-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -1176,4 +1179,8 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/mdakhtar03/dsa-practice/tree/master/0278-first-bad-version) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/mdakhtar03/dsa-practice/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
