@@ -79,6 +79,7 @@
 | [0162-find-peak-element](https://github.com/mdakhtar03/dsa-practice/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/mdakhtar03/dsa-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/mdakhtar03/dsa-practice/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/mdakhtar03/dsa-practice/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/mdakhtar03/dsa-practice/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/mdakhtar03/dsa-practice/tree/master/0300-longest-increasing-subsequence) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/mdakhtar03/dsa-practice/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -1171,4 +1172,8 @@
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/mdakhtar03/dsa-practice/tree/master/0743-network-delay-time) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/mdakhtar03/dsa-practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
