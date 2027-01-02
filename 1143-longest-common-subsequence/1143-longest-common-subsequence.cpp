@@ -59,10 +59,32 @@ public:
         return dp[0][0];
 
     }
+    int solveUsingSO(string t1, string t2){
+        //vector<vector<int>> dp(t1.size()+1, vector<int>(t2.size()+1, 0));
+        vector<int> curr(t2.length()+1, 0);
+        vector<int> next(t2.length()+1, 0);
+        for(int i = t1.size()-1; i>=0; i--){
+            for(int j=t2.size()-1; j>=0; j--){
+                int ans = 0;
+                if(t1[i] == t2[j]){
+                    ans = 1 + next[j+1];
+                }
+                else{
+                    ans = max(next[j],curr[j+1]);
+                }
+                curr[j] = ans;
+            }
+            //shift
+            next = curr;
+        }
+
+        return next[0];
+
+    }
     int longestCommonSubsequence(string text1, string text2) {
     //     int n = max(text1.size(),text2.size());
     //     vector<vector<int>> dp(n+1, vector<int>(n+1, -1));
     //    return solveUsingMem(text1, text2, 0,0,dp); 
-            return solveUsingTabulation(text1, text2);
+            return solveUsingSO(text1, text2);
     }
 };
