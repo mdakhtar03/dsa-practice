@@ -61,20 +61,37 @@ public:
 
         vector<vector<int>> dp(n+1, vector<int>(m+1, 0));
         //Base Case
-        for(int i = n-1; i>=0 ; i--){
-            dp[n-1][0] = m-n;
+        for(int j = 0; j<=m; j++){
+            dp[n][j] = m-j;
         }
         
-        for(int i = m-1; i>=0 ; i--){
-            dp[m-1][0] = n-m;
+        for(int i = 0; i<=n; i++){
+            dp[i][m] = n-i;
         }
 
-        for(int i = n-2; i>=0; i--){
-            for(int j = m-2; j>=0; j--){
+        for(int i = n-1; i>=0; i--){
+            for(int j = m-1; j>=0; j--){
+
+
+                int ans = 0; 
+                if(word1[i] == word2[j]){
+                    ans = dp[i+1][j+1];
+                }
+                else{
+                    //Insert,
+                    int insert = 1 + dp[i][j+1];
+                    //delete
+                    int del = 1 + dp[i+1][j];
+                    //replace
+                    int replace = 1 + dp[i+1][j+1];
+                    ans = min({insert,del,replace});
+                }
+
+                dp[i][j] = ans;
 
             }
         }
-    return 0;
+    return dp[0][0];
     }
 
     int minDistance(string word1, string word2) {
@@ -89,6 +106,6 @@ public:
 
         vector<vector<int>> dp(n+1, vector<int>(m+1, -1));
         
-        return solveUsingMem(word1,word2,0,0,dp);
+        return solveUsingTabulation(word1,word2);
     }
 };
