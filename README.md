@@ -298,6 +298,7 @@
 | [0032-longest-valid-parentheses](https://github.com/mdakhtar03/dsa-practice/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/mdakhtar03/dsa-practice/tree/master/0049-group-anagrams) |
 | [0071-simplify-path](https://github.com/mdakhtar03/dsa-practice/tree/master/0071-simplify-path) |
+| [0072-edit-distance](https://github.com/mdakhtar03/dsa-practice/tree/master/0072-edit-distance) |
 | [0125-valid-palindrome](https://github.com/mdakhtar03/dsa-practice/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/mdakhtar03/dsa-practice/tree/master/0168-excel-sheet-column-title) |
 | [0179-largest-number](https://github.com/mdakhtar03/dsa-practice/tree/master/0179-largest-number) |
@@ -675,6 +676,7 @@
 | [0045-jump-game-ii](https://github.com/mdakhtar03/dsa-practice/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/mdakhtar03/dsa-practice/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/mdakhtar03/dsa-practice/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/mdakhtar03/dsa-practice/tree/master/0072-edit-distance) |
 | [0118-pascals-triangle](https://github.com/mdakhtar03/dsa-practice/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mdakhtar03/dsa-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/mdakhtar03/dsa-practice/tree/master/0198-house-robber) |
