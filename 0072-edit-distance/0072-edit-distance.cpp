@@ -48,13 +48,34 @@ public:
             int del = 1 + solveUsingMem(word1, word2, i+1, j,dp);
             //replace
             int replace = 1 + solveUsingMem(word1, word2, i+1, j+1,dp);
-            return dp[i][j] = min({insert,del,replace});
+            ans = min({insert,del,replace});
         }
 
-        return ans;
+        return dp[i][j] = ans;
 
     }
+    
+    int solveUsingTabulation(string& word1, string& word2){
+        int n = word1.size();
+        int m = word2.size();
 
+        vector<vector<int>> dp(n+1, vector<int>(m+1, 0));
+        //Base Case
+        for(int i = n-1; i>=0 ; i--){
+            dp[n-1][0] = m-n;
+        }
+        
+        for(int i = m-1; i>=0 ; i--){
+            dp[m-1][0] = n-m;
+        }
+
+        for(int i = n-2; i>=0; i--){
+            for(int j = m-2; j>=0; j--){
+
+            }
+        }
+    return 0;
+    }
 
     int minDistance(string word1, string word2) {
         if(word1.size() == 0)
