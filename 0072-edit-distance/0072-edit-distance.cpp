@@ -137,16 +137,16 @@ public:
     return next[0];
     }
     int minDistance(string word1, string word2) {
-        if(word1.size() == 0)
-            return word2.size();
+        // if(word1.size() == 0)
+        //     return word2.size();
         
-        if(word2.size() == 0)
-            return word1.size();
+        // if(word2.size() == 0)
+        //     return word1.size();
         
-        int n = word1.size();
-        int m = word2.size();
+        // int n = word1.size();
+        // int m = word2.size();
 
-        vector<vector<int>> dp(n+1, vector<int>(m+1, -1));
+        // vector<vector<int>> dp(n+1, vector<int>(m+1, -1));
         
         return solveUsingSO(word1,word2);
     }
