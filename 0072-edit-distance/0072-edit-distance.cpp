@@ -93,7 +93,49 @@ public:
         }
     return dp[0][0];
     }
+     int solveUsingSO(string& word1, string& word2){
+        int n = word1.size();
+        int m = word2.size();
+        vector<int> curr(m+1,0);
+        vector<int> next(m+1,0);
+        // vector<vector<int>> dp(n+1, vector<int>(m+1, 0));
+        //Base Case
+        for(int j = 0; j<=m; j++){
+            next[j] = m-j;
+        }
+        
+        // for(int i = 0; i<=n; i++){
+        //     dp[i][m] = n-i;
+        // }
 
+        for(int i = n-1; i>=0; i--){
+
+            curr[m] = n-i;
+
+            for(int j = m-1; j>=0; j--){
+
+                int ans = 0; 
+                if(word1[i] == word2[j]){
+                    ans = next[j+1];
+                }
+                else{
+                    //Insert,
+                    int insert = 1 + curr[j+1];
+                    //delete
+                    int del = 1 + next[j];
+                    //replace
+                    int replace = 1 + next[j+1];
+                    ans = min({insert,del,replace});
+                }
+
+                curr[j] = ans;
+
+            }
+            //Shifting
+            next = curr;
+        }
+    return next[0];
+    }
     int minDistance(string word1, string word2) {
         if(word1.size() == 0)
             return word2.size();
@@ -106,6 +148,6 @@ public:
 
         vector<vector<int>> dp(n+1, vector<int>(m+1, -1));
         
-        return solveUsingTabulation(word1,word2);
+        return solveUsingSO(word1,word2);
     }
 };
